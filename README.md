@@ -5,3 +5,4 @@ battery voltage), detects faults, and produces a summary report with charts.
 
 ## Status
 In progress — part of my 30-day Python plan.
+README.md: - Day 22: repo set up
